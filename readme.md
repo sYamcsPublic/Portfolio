@@ -75,6 +75,14 @@ ConsoleJSはwebアプリのデバッグを支援する独自のライブラリ�
 
 YouTubeToolはYouTubeのチャンネルURLからチャンネル情報や動画情報を取得して、Googleスプレッドシートに出力するツールです。デモ版では一部の機能を制限していますが、導入をご検討される際はお気軽にご連絡ください。
 
+## 開発支援ツール — Pekemalu Works
+
+個人開発で得た知見を活かし、Webアプリ開発や動作検証などで役立つ小さな開発支援ツールを制作・公開しています。
+
+現在は、ブラウザ内でファイルやフォルダを扱うためのJavaScript / TypeScriptライブラリ、Webアプリのトラブル切り分けを支援する診断ツール、HTTPレスポンスを再現するローカルテストサーバーなどを公開しています。
+
+商品一覧： [Pekemalu Works（BOOTH）](https://pekemalu.booth.pm/)
+
 ## 最後に
 もし興味がございましたら syamcspublic+business@gmail.com もしくは、[クラウドワークス](https://crowdworks.jp/) の [sYamcs](https://crowdworks.jp/public/employees/156976) までお気軽にお問い合わせください。
 
